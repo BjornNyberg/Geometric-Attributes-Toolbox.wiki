@@ -6,7 +6,7 @@ Please use one of the links below to get started!
 
 | User Guide | Examples |
 | ------------- | ------------- | 
-| [<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Figure.jpg" width="80" height="80">](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/README.pdf)  | [<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Analyze.jpg" width="100" height="60">](https://github.com/BjornNyberg/NetworkGT/wiki/Tools) |
+| [<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Figure.jpg" width="80" height="80">](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/README.pdf)  | [<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Analyze.jpg" width="100" height="60">](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Examples) |
 
 ***  
 Kind regards,
