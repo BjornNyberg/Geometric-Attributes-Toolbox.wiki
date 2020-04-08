@@ -1,4 +1,4 @@
-## **Papers and Dissertations**
+## **Citations**
 
 T. I. Lane, R. A. Nanson, B. K. Vakarelov, R. B. Ainsworth and S. E. Dashtgard
 Geological Society, London, Special Publications, 444, 305-334, 7 July 2016, https://doi.org/10.1144/SP444.9
