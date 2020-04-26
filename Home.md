@@ -14,6 +14,9 @@ If you use the Geometric Attributes toolbox in your research, please cite:
 ***  
 Nyberg, B., Buckley, S.J., Howell, J.A., Nanson, R.A., (2015). Geometric attribute and shape characterization of modern depositional elements: A quantitative GIS method for empirical analysis, Computers & Geosciences, Vo. 82, 2015, p. 191-204.
 
+### Feature Requests
+1. ['Selected features only'](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/issues/5) option is currently not implemented.
+
 ### Questions or need help?
 
 To report errors, bugs or request new features please submit those [here.](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/issues)
