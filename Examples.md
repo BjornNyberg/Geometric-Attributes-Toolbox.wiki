@@ -1,6 +1,9 @@
-## **Polygon Tools**
-### Centerlines
+## **Tools**
+[Line Tools](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Line-Tools) - Linestring tools including directional centerline, sinuosity and tortuosity.
 
+[Polygon Tools](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Polygon-Tools) - Polygon tools including centerlines, adjacency and geometric attributes (width and deviation). 
+
+[Raster Tools](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Raster-Tools) - Raster tools including centerline creation, transects and thresholding.
 
 ## **Citations**
 
