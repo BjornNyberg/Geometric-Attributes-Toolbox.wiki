@@ -1,6 +1,8 @@
 ## **Adjacency**
+Please refer to page 20 of the [user guide](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/README.pdf).
 
 ## **Centerlines**
+Please refer to page 11 of the [user guide](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/README.pdf).
 This dataset is from OpenStreetMap containing one dissolve polygon representing roads of London. The centerlines tool script has the following options:
 
 #### Centerlines
@@ -18,7 +20,11 @@ In this case the algorithm will define all centerlines from one startpoint to on
 
 Trim iterations will be able to find multiple endpoints. In this example trim iterations were set at 10 but will vary depending on the complexity of your polygon (i.e. how many vertices will define a new branch).
 ## **Geometric Attributes**
+Please refer to page 15 of the [user guide](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/README.pdf).
 
 ## **Remove Overlap**
+Please refer to page 8 of the [user guide](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/README.pdf).
 
 ## **Shape Analysis**
+Please refer to page 19 of the [user guide](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/README.pdf).
+
