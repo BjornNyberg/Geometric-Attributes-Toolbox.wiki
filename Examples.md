@@ -1,5 +1,5 @@
 ## **Tools**
-Please note that the examples below are a work in progress created in my spare time. If you wish to contribute to the wiki please do not hestiate to contact. Please note that the current [user guide](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/README.pdf) is not updated to the latest QGIS release. 
+_Please note that the examples below are a work in progress created in my spare time. If you wish to contribute to the wiki please do not hestiate to contact. NB - the current [user guide](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/README.pdf) is not updated to the latest QGIS release._
 
 [Line Tools](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Line-Tools) - Linestring tools including directional centerline, sinuosity and tortuosity.
 
