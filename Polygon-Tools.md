@@ -1,7 +1,7 @@
 ## **Adjacency**
 
 ## **Centerlines**
-This dataset is from OpenStreetMap containing one dissolve polygon representing roads of London.The centerlines tool available under the polygons tab has the following options:
+This dataset is from OpenStreetMap containing one dissolve polygon representing roads of London. The centerlines tool script has the following options:
 
 #### Centerlines
 <img src="https://user-images.githubusercontent.com/37108459/99538930-ee5bb280-29ad-11eb-9dcf-21569c57c4ea.jpg" width="500">
