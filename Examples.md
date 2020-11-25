@@ -1,4 +1,6 @@
 ## **Tools**
+Please note that the examples below are a work in progress created in my spare time. If you wish to contribute to the wiki please do not hestiate to contact. Please note that the current [user guide](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/README.pdf) is not updated to the latest QGIS release. 
+
 [Line Tools](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Line-Tools) - Linestring tools including directional centerline, sinuosity and tortuosity.
 
 [Polygon Tools](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Polygon-Tools) - Polygon tools including centerlines, adjacency and geometric attributes (width and deviation). 
@@ -51,6 +53,6 @@ distributive fluvial systems, 2018, MSc Thesis, Department of Earth Sciences, Un
 Muyun Cai, Curve characterization with high-order tensor singular value decomposition, 2016, MSc Thesis, University of Illinois
 
 ## Other examples?
-Do you have other examples that you would like to share showcasing the tools? If so, please share them! For additional examples please visit the [user guide](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/README.pdf) although please note that the user guide is currently outdated.
+Do you have other examples that you would like to share showcasing the tools? If so, please share them! 
 
 Please contact Bjorn Nyberg at bjorn.nyberg@uib.no
