@@ -3,7 +3,7 @@ Please refer to page 20 of the [user guide](https://github.com/BjornNyberg/Geome
 
 ## **Centerlines**
 Please refer to page 11 of the [user guide](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/README.pdf).
-This dataset is from OpenStreetMap containing one dissolve polygon representing roads of London. The centerlines tool script has the following options:
+The dataset below is from OpenStreetMap containing one dissolve polygon representing roads of London. The centerlines tool script has the following options:
 
 #### Centerlines
 <img src="https://user-images.githubusercontent.com/37108459/99538930-ee5bb280-29ad-11eb-9dcf-21569c57c4ea.jpg" width="500">
