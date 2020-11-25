@@ -1,4 +1,5 @@
 ## **Centerlines (Skeletonize)**
+Digitises a fracture network from a binary raster image by thinning the objects within the raster until they are one pixel wide ([Skeletonisation](https://scikit-image.org/docs/stable/auto_examples/edges/plot_skeleton.html#sphx-glr-auto-examples-edges-plot-skeleton-py)).
 
 ## **Sample Transects**
 
