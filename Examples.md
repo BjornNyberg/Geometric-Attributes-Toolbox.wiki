@@ -1,3 +1,22 @@
+## **Polygon Tools**
+### Centerlines
+This dataset is from Open StreetMap containing one dissolve polygon representing roads of London.The centerlines tool available under the polygons tab has the following options:
+
+#### Centerlines
+<img src="https://user-images.githubusercontent.com/37108459/99538930-ee5bb280-29ad-11eb-9dcf-21569c57c4ea.jpg" width="500">
+
+In this case a centerline is created from one startpoint to the endpoint representing the longest shortest pathway in the polygon.
+
+#### All Centerlines
+<img src="https://user-images.githubusercontent.com/37108459/99538965-f6b3ed80-29ad-11eb-86db-f16b6977fd81.jpg" width="500">
+
+In this case the algorithm will define all centerlines from one startpoint to one endpoint. 
+
+#### Trim iterations
+<img src="https://user-images.githubusercontent.com/37108459/99539290-55796700-29ae-11eb-8177-336cf327be69.jpg" width="500">
+
+Trim iterations will be able to find multiple endpoints. In this example trim iterations were set at 10 but will vary depending on the complexity of your polygon (i.e. how many vertices will define a new branch).
+
 ## **Citations**
 
 T. I. Lane, R. A. Nanson, B. K. Vakarelov, R. B. Ainsworth and S. E. Dashtgard
@@ -44,6 +63,6 @@ distributive fluvial systems, 2018, MSc Thesis, Department of Earth Sciences, Un
 Muyun Cai, Curve characterization with high-order tensor singular value decomposition, 2016, MSc Thesis, University of Illinois
 
 ## Other examples?
-Do you have other examples that you would like to share? If so, we would love to hear of them! 
+Do you have other examples that you would like to share showcasing the tools? If so, please share them! For additional examples please visit the [user guide](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/README.pdf) although please note that the user guide is currently outdated.
 
 Please contact Bjorn Nyberg at bjorn.nyberg@uib.no
