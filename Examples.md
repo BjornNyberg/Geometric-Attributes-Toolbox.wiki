@@ -1,8 +1,3 @@
-## **User Guide**
-_NB - The current [user guide](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/README.pdf) is not updated to the latest Geometric Attributes QGIS release but still contain valuable examples that may be useful._
-
-The **Congo River Dataset** used in the original [article](https://www.researchgate.net/profile/Bjoern_Nyberg/publication/279520204_Geometric_Attribute_and_Shape_Characterization_of_Modern_Depositional_Elements_A_Quantitative_GIS_Method_for_Empirical_Analysis/links/56f2aa1408ae354d162af6be/Geometric-Attribute-and-Shape-Characterization-of-Modern-Depositional-Elements-A-Quantitative-GIS-Method-for-Empirical-Analysis.pdf) is available [here](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/tree/master/Datasets) to test the algorithms and to follow the original [user guide](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/README.pdf).
-
 ## **Tools**
 _NB - the examples below are a work in progress created in my spare time. If you wish to contribute to the wiki please do not hestiate to contact._
 
@@ -11,6 +6,12 @@ _NB - the examples below are a work in progress created in my spare time. If you
 [Polygon Tools](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Polygon-Tools) - Polygon tools including centerlines, adjacency and geometric attributes (width and deviation). 
 
 [Raster Tools](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Raster-Tools) - Raster tools including centerline creation, transects and thresholding.
+
+## **User Guide**
+_NB - The current [user guide](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/README.pdf) is not updated to the latest Geometric Attributes QGIS release but still contain valuable examples that may be useful._
+
+The **Congo River Dataset** used in the original [article](https://www.researchgate.net/profile/Bjoern_Nyberg/publication/279520204_Geometric_Attribute_and_Shape_Characterization_of_Modern_Depositional_Elements_A_Quantitative_GIS_Method_for_Empirical_Analysis/links/56f2aa1408ae354d162af6be/Geometric-Attribute-and-Shape-Characterization-of-Modern-Depositional-Elements-A-Quantitative-GIS-Method-for-Empirical-Analysis.pdf) is available [here](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/tree/master/Datasets) to test the algorithms and to follow the original [user guide](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/README.pdf).
+
 
 ## **Citations**
 
