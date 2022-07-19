@@ -12,7 +12,6 @@
 5. **Install the necessary python modules manually.** See the official Python instructions [here](https://packaging.python.org/tutorials/installing-packages/)
 
 Please install the following dependencies: 
-***
 * 'networkx'
-***
+
 6. Geometric Attributes is installed and ready!
