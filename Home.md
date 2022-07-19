@@ -4,9 +4,9 @@ This wiki page contains up-to-date information regarding the user-guide and exam
 
 Please use one of the links below to get started!
 
-| User Guide | Examples | Article |
-| ------------- | ------------- | ------------- | 
-| [<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Figure.jpg" width="80" height="80">](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/README.pdf)  | [<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Analyze.jpg" width="100" height="60">](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Examples) |  [<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Read.jpg" width="100" height="60">](https://www.researchgate.net/profile/Bjoern_Nyberg/publication/279520204_Geometric_Attribute_and_Shape_Characterization_of_Modern_Depositional_Elements_A_Quantitative_GIS_Method_for_Empirical_Analysis/links/56f2aa1408ae354d162af6be/Geometric-Attribute-and-Shape-Characterization-of-Modern-Depositional-Elements-A-Quantitative-GIS-Method-for-Empirical-Analysis.pdf) |
+|Installation | User Guide | Examples | Article |
+| ------------- | ------------- | ------------- | ------------- | 
+| [<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Install.jpg" width="80" height="80">](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Installation) | [<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Figure.jpg" width="80" height="80">](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/README.pdf)  | [<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Analyze.jpg" width="100" height="60">](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Examples) |  [<img src="https://github.com/BjornNyberg/NetworkGT/blob/master/Images/Read.jpg" width="100" height="60">](https://www.researchgate.net/profile/Bjoern_Nyberg/publication/279520204_Geometric_Attribute_and_Shape_Characterization_of_Modern_Depositional_Elements_A_Quantitative_GIS_Method_for_Empirical_Analysis/links/56f2aa1408ae354d162af6be/Geometric-Attribute-and-Shape-Characterization-of-Modern-Depositional-Elements-A-Quantitative-GIS-Method-for-Empirical-Analysis.pdf) |
 
 
 ### Citation
