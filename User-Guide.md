@@ -2,7 +2,7 @@
 
 Make sure to first install the Geometric Attributes plugin for QGIS which is explained in detail [here](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Installation). To use the Geometric Attributes toolbox, it is important that the dataset is in a projected coordinate system (e.g. UTM) in order to properly analyze the geometry. 
 
-If you require any additional help, please do not hestiate to ask.    
+If you require any additional help, please check the [FAQ](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/FAQ) and closed [issues](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/issues?q=is%3Aissue+is%3Aclosed) section before posting a new issue or email. 
 
 ***_Note - This user guide is a work in progress. For additional background, please refer to the old user guide as well available [here](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/README.pdf)._***                     
 
