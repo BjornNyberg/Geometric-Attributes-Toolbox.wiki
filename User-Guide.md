@@ -75,7 +75,7 @@ If you examine the 'Distance' field assigned to the centerlines of each Mid-Chan
 
 Hopefully, you will now see that the centerlines distances of each mid-channel bar are increasing in the same direction! 
 
-![Media2 (1)](https://user-images.githubusercontent.com/37108459/179213806-20d5aaca-fef4-425e-ad09-783996c772b3.gif)
+https://user-images.githubusercontent.com/37108459/233858752-a743f1a3-49e9-4ffa-9259-aa1d7f9b72d0.mp4
 
 ***
 
@@ -92,6 +92,11 @@ Examine the attribute table, you will notice that there are several new fields i
 
 ***_Note - The fast compute option is quicker and will measure width as simply the closest distance from each centerline point to the polygon edge times 2._***
 
+
+https://user-images.githubusercontent.com/37108459/233858793-c56b1731-79f6-4f79-b573-432e4b901024.mp4
+
+
+
 ***
 ### 5. Quality Control
 Creating perpendicular lines to the centerline to measure width and other parameters may create errenous values depending on the accuracy of the original centerline. While increasing the accuracy of the centerline would be ideal by creating a more dense vertex spacing, this may not be computationally reasonable. Another way is to simply delete those values that are likely wrong by using a threshold on the 'Diff' field. Here we will use the following steps:
@@ -106,6 +111,8 @@ Creating perpendicular lines to the centerline to measure width and other parame
 
 We have improved our geometrical analyses by removing any perpendicular width measurement that differs by more than 5% between the left and right side of the centerline. 
 
+https://user-images.githubusercontent.com/37108459/233858839-010eec05-54fb-44c4-b075-13908e978f4a.mp4
+
 ### 6. Shape Analysis
 
 Once we have defined the centerline and geometrical attributes of the mid-channel bars, we can define the shape of each features as either 1) ellipical/rectangular, 2) sinuous and 3) cresentric with either a linear, asymmetrical or symmetrical pattern to yield 9 possible classes. 
@@ -119,6 +126,10 @@ Use the 'Shape Analysis' tool found under the Polygons toolbox and use the follo
 
 The results show the mid-channel bars as a new polygon shapefile. Examine the new attribute table and you will notice a new field called 'Shape' that will show the geometry of shape the of the feature. 
 
+https://user-images.githubusercontent.com/37108459/233858896-5c259e9a-b45c-4415-b19f-334221d32fa3.mp4
+
+
+
 ### 7. Adjacency
 
 The adjacency tool will show which polygon features are connected to which feature and the length of the perimeter shared between those two polygons. Use the 'Adjacency' tool found under the Polygons toolbox and use the following parameters.
@@ -131,6 +142,9 @@ The adjacency tool will show which polygon features are connected to which featu
 The resulting attribute table of the output will contain an ORIG_ID field that indicated the ID used for the polygon. The 'Adjacent' will populate all the ORIG_IDs that are the current polygon has intersected sperated by a comma field. Lastly, the attributes table will contain one field for each unique field in the 'Shape' parameter showing the length shared between the current polygon and that field. This may be useful to identify for example, how long does the current polygon share a border with an ellipictal assymetrical mid-channel bar? 
 
 ***_Note - A tolerance is needed to create an intersected region between the two adjacent polygons. The shared perimeter between two polygon is thus an estimate calculated based on the intersected length of the polygons divided by two._***
+
+https://user-images.githubusercontent.com/37108459/233858892-77471ad7-2f2e-43cf-b79f-991e516de8c2.mp4
+
 
 
 
