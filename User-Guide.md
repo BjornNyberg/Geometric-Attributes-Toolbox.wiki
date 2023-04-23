@@ -178,8 +178,9 @@ To create regularlly spaced transects along any centerline, the 'Transects by Di
     3. Vertex Density -> 100
 
 This will create a transect roughly every 1 km that is 1 km wide to either side of the centerline (e.g. 2 km width in total). It is always advisable to have the vertex density lower than the sampling distance to ensure that the angle and desired sampling is achieved. 
-https://user-images.githubusercontent.com/37108459/233870276-893e2691-d473-418f-b33a-8f8fb5e84eca.mp4
 
+
+https://user-images.githubusercontent.com/37108459/233870268-3ec977e6-c3c1-4c8a-b961-caaf67148b7a.mp4
 
 ## Raster Tools
 ### 1. Thresholding
@@ -190,13 +191,13 @@ https://user-images.githubusercontent.com/37108459/233870275-d9a88101-c676-473a-
 
 ### 3. Sample Transects
 
-This tool can be used to sample a raster datasets at the end vertex of every linestring segment. As such it may be important to use the QGIS 'explode tool' or 'Distance Along Centerline' tool in step 3 of the Linestring toolbox to create multiple linestring segments. In the video below, the 'Distance Along Centerline' tool is used on the transects created earlier in this tutorial in step 6 of the Linestring toolbox. This created multiple line segments that subsequently be sampled by the Sample Transects tool using the following parameters.
+This tool can be used to sample a raster datasets at the end vertex of every linestring segment. As such it may be important to use the QGIS 'explode tool' or 'Distance Along Centerline' tool in step 3 of the Linestring toolbox to create multiple linestring segments. In the video below, the 'Distance Along Centerline' tool is used on the transects created earlier step 6 of the Linestring toolbox tutorial. This created multiple line segments that subsequently can be sampled by the 'Sample Transects' tool using the following parameters.
 
-    1. Transects -> Transects
+    1. Transects -> Transects (or Distance Along Centerline output)
     2. Raster -> Congo River
 
-https://user-images.githubusercontent.com/37108459/233870268-3ec977e6-c3c1-4c8a-b961-caaf67148b7a.mp4
 
+https://user-images.githubusercontent.com/37108459/233870276-893e2691-d473-418f-b33a-8f8fb5e84eca.mp4
 
 
 
