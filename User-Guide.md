@@ -143,6 +143,21 @@ https://user-images.githubusercontent.com/37108459/233858896-5c259e9a-b45c-4415-
 ### 1. Sinuosity
 ### 2. Distance Along Centerline
 
+https://user-images.githubusercontent.com/37108459/233870262-915a40e2-996c-4f81-a4e7-cf60bfa9a23a.mp4
+
+
+https://user-images.githubusercontent.com/37108459/233870264-fad1efb8-9451-452c-a9c9-bdc7f5b5b8f0.mp4
+
+https://user-images.githubusercontent.com/37108459/233870275-d9a88101-c676-473a-b6b4-e0936a227f13.mp4
+
+
+https://user-images.githubusercontent.com/37108459/233870268-3ec977e6-c3c1-4c8a-b961-caaf67148b7a.mp4
+
+
+
+https://user-images.githubusercontent.com/37108459/233870276-893e2691-d473-418f-b33a-8f8fb5e84eca.mp4
+
+
 
 ## Raster Tools
 ### 1. Centerlines
