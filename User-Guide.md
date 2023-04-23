@@ -186,11 +186,16 @@ https://user-images.githubusercontent.com/37108459/233870276-893e2691-d473-418f-
 ### 2. Centerlines
 Create a centerline to be used with the Polygon or Linestring tools based on a binary raster image. This binary raster image may be created by using the thresholding tool mentioned in step 1. The example in the video below is shown from the Congo River for demonstrate purpose and was created by using the original Congo River polygon and converting it to a raster. Different centerline tools and parameters are available, please check the scikit [manual](https://scikit-image.org/docs/dev/auto_examples/edges/plot_skeleton.html) which this tool is based on. 
 
-https://user-images.githubusercontent.com/37108459/233870268-3ec977e6-c3c1-4c8a-b961-caaf67148b7a.mp4
+https://user-images.githubusercontent.com/37108459/233870275-d9a88101-c676-473a-b6b4-e0936a227f13.mp4
+
 ### 3. Sample Transects
 
+This tool can be used to sample a raster datasets at the end vertex of every linestring segment. As such it may be important to use the QGIS 'explode tool' or 'Distance Along Centerline' tool in step 3 of the Linestring toolbox to create multiple linestring segments. In the video below, the 'Distance Along Centerline' tool is used on the transects created earlier in this tutorial in step 6 of the Linestring toolbox. This created multiple line segments that subsequently be sampled by the Sample Transects tool using the following parameters.
 
-https://user-images.githubusercontent.com/37108459/233870275-d9a88101-c676-473a-b6b4-e0936a227f13.mp4
+    1. Transects -> Transects
+    2. Raster -> Congo River
+
+https://user-images.githubusercontent.com/37108459/233870268-3ec977e6-c3c1-4c8a-b961-caaf67148b7a.mp4
 
 
 
