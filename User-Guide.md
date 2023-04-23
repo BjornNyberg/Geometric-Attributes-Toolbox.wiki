@@ -18,7 +18,7 @@ This tutorial will show a few steps needed to derive geometrical information fro
 
 ### 1. River Polygon Tools
 
-To analyze the centerlines and all possible paths from start to endpoint along the Congo River polygon, we will use the 'All' function within the 'Centerlines' tool found under the Polygons tab. For the different centerline options, please check out this [link](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Polygon-Tools#centerlines). For now, we will use the following options:
+To analyze the centerlines and all possible paths from start to endpoint along the Congo River polygon, we will use the 'All' function within the 'Centerlines' tool found under the Polygons tab. For the different centerline options, please check out this [link](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/FAQ#what-are-the-different-options-for-the-centerlines-tool). For now, we will use the following options:
 
     1. Polygons -> CongoRiver
     2. Centerlines -> All
