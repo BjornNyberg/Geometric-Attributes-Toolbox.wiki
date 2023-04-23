@@ -48,6 +48,10 @@ Based on the output from the tool, visualize the change in distance along the Co
     3. Value -> Distance
     4. Classify
 
+
+https://user-images.githubusercontent.com/37108459/233859213-2dda1347-458d-4ba1-8f50-c750096eb580.mp4
+
+
 ### 2. Mid-Channel Bar Centerlines
 
 For the mid-channel bars of along the Congo River, we are not interested in defining multiple centerlines for each polygon. For this reason we will use the following paramters.
@@ -111,7 +115,7 @@ Creating perpendicular lines to the centerline to measure width and other parame
 
 We have improved our geometrical analyses by removing any perpendicular width measurement that differs by more than 5% between the left and right side of the centerline. 
 
-https://user-images.githubusercontent.com/37108459/233858839-010eec05-54fb-44c4-b075-13908e978f4a.mp4
+https://user-images.githubusercontent.com/37108459/233858892-77471ad7-2f2e-43cf-b79f-991e516de8c2.mp4
 
 ### 6. Shape Analysis
 
@@ -126,9 +130,8 @@ Use the 'Shape Analysis' tool found under the Polygons toolbox and use the follo
 
 The results show the mid-channel bars as a new polygon shapefile. Examine the new attribute table and you will notice a new field called 'Shape' that will show the geometry of shape the of the feature. 
 
-https://user-images.githubusercontent.com/37108459/233858896-5c259e9a-b45c-4415-b19f-334221d32fa3.mp4
 
-
+https://user-images.githubusercontent.com/37108459/233858839-010eec05-54fb-44c4-b075-13908e978f4a.mp4
 
 ### 7. Adjacency
 
@@ -143,7 +146,7 @@ The resulting attribute table of the output will contain an ORIG_ID field that i
 
 ***_Note - A tolerance is needed to create an intersected region between the two adjacent polygons. The shared perimeter between two polygon is thus an estimate calculated based on the intersected length of the polygons divided by two._***
 
-https://user-images.githubusercontent.com/37108459/233858892-77471ad7-2f2e-43cf-b79f-991e516de8c2.mp4
+https://user-images.githubusercontent.com/37108459/233858896-5c259e9a-b45c-4415-b19f-334221d32fa3.mp4
 
 
 
