@@ -185,7 +185,7 @@ https://user-images.githubusercontent.com/37108459/233870268-3ec977e6-c3c1-4c8a-
 ## Raster Tools
 ### 1. Thresholding
 
-Thresholding is used to create a binary image for use in centerline (skeletal) representations (e.g. step #2). Based on the scikit-image package, please refer to the user manual availabe [here](https://scikit-image.org/docs/dev/auto_examples/applications/plot_thresholding.html) for more information about the available parameters. 
+Thresholding is used to create a binary image for use in centerline (skeletal) representations (e.g. step #2). Based on the scikit-image package, please refer to the user manual available [here](https://scikit-image.org/docs/dev/auto_examples/segmentation/plot_thresholding.html) for more information about the parameters. 
  
 ![](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/Example.png)
 
