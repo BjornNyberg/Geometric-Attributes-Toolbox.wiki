@@ -37,6 +37,8 @@ To analyze the centerlines and all possible paths from start to endpoint along t
 
 ***_Note - This step may take some time to complete. If it takes too long, consider using the simplify vertex spacing and/or reduce the densify vertex spacing!_***
 
+https://user-images.githubusercontent.com/37108459/233858545-66bf4d72-9ee3-4ff8-9151-dfd023ec92c5.mp4
+
 The last parameter in this tool will create an additional vertex every 250 meters (map units) to increase the resolution/accuracy of the centerline calculations. A simplify vertex spacing can also be used to simplify the geometry in certain locations, if it is super complex and the additional vertices create computational processes.
 
 Based on the output from the tool, visualize the change in distance along the Congo River by following these steps:
