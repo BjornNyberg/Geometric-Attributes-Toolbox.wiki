@@ -12,7 +12,7 @@ For this example, we will use the Congo River dataset available for download [he
 
 Once downloaded, drag and drop the contents within the QGIS map.
 
-##  Polygon Geometries
+##  Polygon Tools
 
 This tutorial will show a few steps needed to derive geometrical information from polygons. To use rasters datasets to define centerlines then check out these [tools](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Raster-Tools). 
 
