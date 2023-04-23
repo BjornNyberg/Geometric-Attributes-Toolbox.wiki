@@ -4,7 +4,7 @@ Make sure to first install the Geometric Attributes plugin for QGIS which is exp
 
 If you require any additional help, please do not hestiate to ask.    
 
-***_Note - This user guide is a work in progress and currently only available for the polygon tools._***                     
+***_Note - This user guide is a work in progress and currently only available for the polygon tools. For a more complete user guide and additional background, please refer to the old user guide as well available [here](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/README.pdf)._***                     
 
 ## Download Example Dataset
 
@@ -73,13 +73,15 @@ Once we have the centerlines, we can start to define geometrical attributes alon
 
 We will keep the rest of the parameters to their default values. In this case, we will sample 100 perpendicular lines at an even spacing for each mid-channel bar. If you want to have an equal spaced samples by distance, then click the 'Sample By Distance' option. You should notice that several perpendicular lines have been created in the output.
 
-Examine the attribute table, you will notice that there are several new fields including the 'Diff' field which will show how much the right width value differs from the left, which can be used in a quality control aspect to delete erronous measurements. There are also two other fields, 'WidthL' and 'WidthR' that will show the absolute difference. For the purpose of this tutorial, we will skip this step, but it is important to analyze this information prior to any statistical analysis. 
+Examine the attribute table, you will notice that there are several new fields including the 'Diff' field which will show how much the right width value differs from the left, which can be used in a quality control aspect to delete erronous measurements. There are also two other fields, 'WidthL' and 'WidthR' that will show the absolute difference. 
 
 ***_Note - The fast compute option is quicker and will measure width as simply the closest distance from each centerline point to the polygon edge times 2._***
 
 ***
+### 5. Quality Control
 
-### 4. Shape Analysis
+
+### 6. Shape Analysis
 
 Once we have defined the centerline and geometrical attributes of the mid-channel bars, we can define the shape of each features as either 1) ellipical/rectangular, 2) sinuous and 3) cresentric with either a linear, asymmetrical or symmetrical pattern to yield 9 possible classes. 
 
@@ -92,7 +94,7 @@ Use the 'Shape Analysis' tool found under the Polygons toolbox and use the follo
 
 The results show the mid-channel bars as a new polygon shapefile. Examine the new attribute table and you will notice a new field called 'Shape' that will show the geometry of shape the of the feature. 
 
-### 5. Adjacency
+### 7. Adjacency
 
 The adjacency tool will show which polygon features are connected to which feature and the length of the perimeter shared between those two polygons. Use the 'Adjacency' tool found under the Polygons toolbox and use the following parameters.
 
