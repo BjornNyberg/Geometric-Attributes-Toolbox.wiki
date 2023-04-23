@@ -1,3 +1,13 @@
+## SAGA or GRASS tools are not working?
+
+You may have to enable GRASS GIS extension in QGIS by opening the 'Options' button on the processing toolbox (see picture below).
+
+![image](https://user-images.githubusercontent.com/37108459/233860696-4bf6eb74-6b08-4f39-97b1-ef929a3ca270.png)
+
+If you are using a newer version of QGIS (3.28? +), then you need enable GRASS GIS via the plugin manager (Plugins -> manage plugins) and check GRASS GIS or SAGA provider.
+
+![image](https://user-images.githubusercontent.com/37108459/233860709-0b7ec351-1da7-4a50-804b-200fdd562cd5.png)
+
 ## What are the different options for the Centerlines tool?
 
 Please refer to the [user guide](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/README.pdf) for additional examples.
@@ -17,3 +27,5 @@ In this case the algorithm will define all centerlines from one startpoint to on
 <img src="https://user-images.githubusercontent.com/37108459/99539290-55796700-29ae-11eb-8177-336cf327be69.jpg" width="500">
 
 Trim iterations will be able to find multiple endpoints. In this example trim iterations were set at 10 but will vary depending on the complexity of your polygon (i.e. how many vertices will define a new branch).
+
+
