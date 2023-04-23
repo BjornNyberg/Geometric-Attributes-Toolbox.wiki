@@ -140,8 +140,12 @@ The resulting attribute table of the output will contain an ORIG_ID field that i
 https://user-images.githubusercontent.com/37108459/233858896-5c259e9a-b45c-4415-b19f-334221d32fa3.mp4
 
 ##  Linestring Tools
+### 1. Sinuosity
+### 2. Distance Along Centerline
+
 
 ## Raster Tools
+### 1. Centerlines
 
 
 
