@@ -60,6 +60,10 @@ For the mid-channel bars of along the Congo River, we are not interested in defi
 
 Optional - Change the Simplify and Densify parameters to check how this impacts the resulting centerline definition!
 
+
+https://user-images.githubusercontent.com/37108459/233858653-fb7695cb-c15f-4a0b-9e7e-616f980c3ac4.mp4
+
+
 ***
 
 ### 3. Directional Centerlines
