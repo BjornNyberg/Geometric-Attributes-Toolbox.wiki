@@ -82,13 +82,23 @@ Once we have the centerlines, we can start to define geometrical attributes alon
 
 We will keep the rest of the parameters to their default values. In this case, we will sample 100 perpendicular lines at an even spacing for each mid-channel bar. If you want to have an equal spaced samples by distance, then click the 'Sample By Distance' option. You should notice that several perpendicular lines have been created in the output.
 
-Examine the attribute table, you will notice that there are several new fields including the 'Diff' field which will show how much the right width value differs from the left, which can be used in a quality control aspect to delete erronous measurements. There are also two other fields, 'WidthL' and 'WidthR' that will show the absolute difference. 
+Examine the attribute table, you will notice that there are several new fields including the 'Diff' field which will show how much the right width value is similar to the left, which can be used to quality control the measurements. There are also two other fields, 'WidthL' and 'WidthR' that will show the absolute value of each measurement. 
 
 ***_Note - The fast compute option is quicker and will measure width as simply the closest distance from each centerline point to the polygon edge times 2._***
 
 ***
 ### 5. Quality Control
+Creating perpendicular lines to the centerline to measure width and other parameters may create errenous values depending on the accuracy of the original centerline. While increasing the accuracy of the centerline would be ideal by creating a more dense vertex spacing, this may not be computationally reasonable. Another way is to simply delete those values that are likely wrong by using a threshold on the 'Diff' field. Here we will use the following steps:
 
+    1. Right click -> Attributes Table
+    2. Left Click -> Select features using an expression
+    3. In the blank box type ->  "Diff" < 95
+    4. Left Click -> Select Features
+    5. Left Click -> Toggle editing mode
+    6. Left Click -> Delete selected features
+    7. Left Click -> 'Toggle editing mode' and save your edits
+
+We have improved our geometrical analyses by removing any perpendicular width measurement that differs by more than 5% between the left and right side of the centerline. 
 
 ### 6. Shape Analysis
 
@@ -114,7 +124,7 @@ The adjacency tool will show which polygon features are connected to which featu
 
 The resulting attribute table of the output will contain an ORIG_ID field that indicated the ID used for the polygon. The 'Adjacent' will populate all the ORIG_IDs that are the current polygon has intersected sperated by a comma field. Lastly, the attributes table will contain one field for each unique field in the 'Shape' parameter showing the length shared between the current polygon and that field. This may be useful to identify for example, how long does the current polygon share a border with an ellipictal assymetrical mid-channel bar? 
 
-***_Note - A tolerance is needed to create an intersected region between the two adjacent polygons. The perimeter will be calculated as the length of the polygon divided by two._***
+***_Note - A tolerance is needed to create an intersected region between the two adjacent polygons. The shared perimeter between two polygon is thus an estimate calculated based on the intersected length of the polygons divided by two._***
 
 
 
