@@ -4,7 +4,7 @@ Make sure to first install the Geometric Attributes plugin for QGIS which is exp
 
 If you require any additional help, please check the [FAQ](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/FAQ) and closed [issues](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/issues?q=is%3Aissue+is%3Aclosed) section before posting a new issue or email. 
 
-***_Note - This user guide is a work in progress. For additional background, please refer to the old user guide as well available [here](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/README.pdf)._***                     
+***_Note - This user guide is a work in progress. For additional background, please refer to the old user guide available [here](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/README.pdf)._***                     
 
 ## Download Example Dataset
 
