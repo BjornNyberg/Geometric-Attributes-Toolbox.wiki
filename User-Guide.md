@@ -1,8 +1,10 @@
 # Getting Started...
 
-Make sure to first install the Geometric Attributes plugin for QGIS which is explained in detail [here](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Installation). To use the Geometric Attributes toolbox, it is important that the dataset is in a projected coordinate system (e.g. UTM) in order to properly analyze geometry. 
+Make sure to first install the Geometric Attributes plugin for QGIS which is explained in detail [here](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Installation). To use the Geometric Attributes toolbox, it is important that the dataset is in a projected coordinate system (e.g. UTM) in order to properly analyze the geometry. 
 
-If you require any additional help, please do not hestiate to ask.                         
+If you require any additional help, please do not hestiate to ask.    
+
+***_Note - This user guide is a work in progress and currently only available for the polygon tools._***                     
 
 ## Download Example Dataset
 
@@ -12,11 +14,11 @@ Once downloaded, drag and drop the contents within the QGIS map.
 
 ##  Polygon Geometries
 
-This tutorial will show a few steps needed to derive geometrical information from polygons. To use rasters datasets to define centerlines then check out these [tools](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Raster-Tools).
+This tutorial will show a few steps needed to derive geometrical information from polygons. To use rasters datasets to define centerlines then check out these [tools](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Raster-Tools). 
 
 ### 1. River Polygon Centerlines
 
-To analyze the centerlines and all possible paths from start to endpoint along the Congo River polygon, we will use the 'All' function within the Centerlines tool. For the different centerline options, please check out this [link](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Polygon-Tools#centerlines). For now, we will use the following options:
+To analyze the centerlines and all possible paths from start to endpoint along the Congo River polygon, we will use the 'All' function within the 'Centerlines' tool found under the Polygons tab. For the different centerline options, please check out this [link](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Polygon-Tools#centerlines). For now, we will use the following options:
 
     1. Polygons -> CongoRiver
     2. Centerlines -> All
@@ -45,11 +47,13 @@ For the mid-channel bars of along the Congo River, we are not interested in defi
     4. Simplify Vertex Spacing -> 0.0
     5. Densify Vertex Spacing - 250.0
 
+Optional - Change the Simplify and Densify parameters to check how this impacts the resulting centerline definition!
+
 ***
 
 ### 3. Directional Centerlines
 
-If you examine the 'Distance' field assigned to the centerlines of each Mid-Channel bar, you will notice that there is no order (e.g. increasing or decreasing upstream along the Congo River). To fix this issue, we will use the centerline distance along the Congo River in step #1 to correct the Mid-channel bar distances. To do this, open the 'Directional Centerline' tool found under the Lines Tool and use the following parameters:
+If you examine the 'Distance' field assigned to the centerlines of each Mid-Channel bar, you will notice that there is no order related to the river channel (e.g. increasing or decreasing upstream along the Congo River). To fix this issue, we will use the centerline distance along the Congo River in step #1 to correct the Mid-channel bar distances. To do this, open the 'Directional Centerline' tool found under the Lines Tool and use the following parameters:
 
     1. Centerlines -> Mid-channel bar Centerlines
     2. Direction -> Congo River Centerlines
@@ -67,8 +71,39 @@ Once we have the centerlines, we can start to define geometrical attributes alon
     2. Centerlines -> Congo Bars Centerlines
     3. Samples -> 100
 
-We will keep the rest of the parameters to their default values. In this case, we will sample 100 perpendicular lines at an even spacing for each mid-channel bar. If you want to have an equal spaced samples by distance, then click the 'Sample By Distance' option. You should notice that several perpendicular lines have been created. If you examine the attribute table, there are several new fields including the 'Diff' field which will show how much the right width value differs from the left, which can be used in a quality control aspect to delete erronous measurements.
+We will keep the rest of the parameters to their default values. In this case, we will sample 100 perpendicular lines at an even spacing for each mid-channel bar. If you want to have an equal spaced samples by distance, then click the 'Sample By Distance' option. You should notice that several perpendicular lines have been created in the output.
+
+Examine the attribute table, you will notice that there are several new fields including the 'Diff' field which will show how much the right width value differs from the left, which can be used in a quality control aspect to delete erronous measurements. There are also two other fields, 'WidthL' and 'WidthR' that will show the absolute difference. For the purpose of this tutorial, we will skip this step, but it is important to analyze this information prior to any statistical analysis. 
 
 ***_Note - The fast compute option is quicker and will measure width as simply the closest distance from each centerline point to the polygon edge times 2._***
 
 ***
+
+### 4. Shape Analysis
+
+Once we have defined the centerline and geometrical attributes of the mid-channel bars, we can define the shape of each features as either 1) ellipical/rectangular, 2) sinuous and 3) cresentric with either a linear, asymmetrical or symmetrical pattern to yield 9 possible classes. 
+
+![image](https://user-images.githubusercontent.com/37108459/233854744-3753e082-9a68-45fc-b18b-5c2344f2e17c.png)
+
+Use the 'Shape Analysis' tool found under the Polygons toolbox and use the following parameters.
+
+    1. Polygons -> CongoBars
+    2. Geometric Attributes -> Congo Bars Geometric Attributes
+
+The results show the mid-channel bars as a new polygon shapefile. Examine the new attribute table and you will notice a new field called 'Shape' that will show the geometry of shape the of the feature. 
+
+### 5. Adjacency
+
+The adjacency tool will show which polygon features are connected to which feature and the length of the perimeter shared between those two polygons. Use the 'Adjacency' tool found under the Polygons toolbox and use the following parameters.
+
+    1. Polygons -> Shape (dervied from step #4)
+    2. Field -> Shape
+    3. Tolerance -> 1.0
+    4. Calculate Shared Perimeter
+
+The resulting attribute table of the output will contain an ORIG_ID field that indicated the ID used for the polygon. The 'Adjacent' will populate all the ORIG_IDs that are the current polygon has intersected sperated by a comma field. Lastly, the attributes table will contain one field for each unique field in the 'Shape' parameter showing the length shared between the current polygon and that field. This may be useful to identify for example, how long does the current polygon share a border with an ellipictal assymetrical mid-channel bar? 
+
+***_Note - A tolerance is needed to create an intersected region between the two adjacent polygons. The perimeter will be calculated as the length of the polygon divided by two._***
+
+
+
