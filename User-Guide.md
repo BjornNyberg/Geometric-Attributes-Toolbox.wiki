@@ -140,27 +140,49 @@ The resulting attribute table of the output will contain an ORIG_ID field that i
 https://user-images.githubusercontent.com/37108459/233858896-5c259e9a-b45c-4415-b19f-334221d32fa3.mp4
 
 ##  Linestring Tools
-### 1. Sinuosity
-### 2. Distance Along Centerline
+### 1. Directional Centerline
+See polygon tools step 3 for an example.
+
+### 2. Sinuosity
+For each linestring, this tool will calculate the sinuosity as distance/shortest pathway. In the video below, sinuosity is measured for the manually drawn centerlines along the same Congo River used in the previous example. 
+
+### 3. Distance Along Centerline
+The distance along centerline tool can be used to define a distance field for a manually interpreted centerline. In this case try the following parameters:
+
+    1. Centerlines -> Centerlines
+    2. Vertex Density -> 1000
+    3. Explode lines -> Checked
+
+This will calculate distance along the centerline every 1 km and the resulting output will be split at each vertex (explode lines). 
 
 https://user-images.githubusercontent.com/37108459/233870262-915a40e2-996c-4f81-a4e7-cf60bfa9a23a.mp4
 
+***_Note - The algorithm is case sensitive and the vector layer containing the centerlines must not have an id field in lower case!_***
+ 
+### 4. Merge Linestrings
+Merge Linestrings will do the opposite of the explode function and merge linestring together that share a common end and start point. Summary statistics of the merged lines can be performed (min, max, mean, range, sum, all) that may be useful to analyze the grouped results.
+
+***_Note - This tool will not merge lines that have multiple intersections._***
+
+### 5. Tortuosity
+
+Tortuosity will calculate the distance along a line from a start and end point. The difference to the shortest path defines the tortuosity of the line. If the start and end point do not occur directly on the line, the algorithm will choose the closest vertex. 
 
 https://user-images.githubusercontent.com/37108459/233870264-fad1efb8-9451-452c-a9c9-bdc7f5b5b8f0.mp4
-
-https://user-images.githubusercontent.com/37108459/233870275-d9a88101-c676-473a-b6b4-e0936a227f13.mp4
+### 6. Transects By Distance
+To create regularlly spaced transects along any centerline, the 'Transects by Distance' tool will achieve this goal.
 
 
 https://user-images.githubusercontent.com/37108459/233870268-3ec977e6-c3c1-4c8a-b961-caaf67148b7a.mp4
 
 
-
-https://user-images.githubusercontent.com/37108459/233870276-893e2691-d473-418f-b33a-8f8fb5e84eca.mp4
-
-
-
 ## Raster Tools
-### 1. Centerlines
+### 1. Thresholding
+### 2. Centerlines
+https://user-images.githubusercontent.com/37108459/233870276-893e2691-d473-418f-b33a-8f8fb5e84eca.mp4
+### 3. Sample Transects
+
+https://user-images.githubusercontent.com/37108459/233870275-d9a88101-c676-473a-b6b4-e0936a227f13.mp4
 
 
 
