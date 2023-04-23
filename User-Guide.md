@@ -1,4 +1,13 @@
-# Getting Started...
+# Tools
+The tools available in the Geometric Attributes plugin are seperated into three different categories of Linestring, Polygon and Raster tools. 
+
+[Line Tools](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Line-Tools) - Linestring tools including directional centerline, sinuosity and tortuosity.
+
+[Polygon Tools](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Polygon-Tools) - Polygon tools including centerlines, adjacency and geometric attributes (width and deviation). 
+
+[Raster Tools](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Raster-Tools) - Raster tools including centerline creation, transects and thresholding.
+
+# User Guide
 
 Make sure to first install the Geometric Attributes plugin for QGIS which is explained in detail [here](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Installation). To use the Geometric Attributes toolbox, it is important that the dataset is in a projected coordinate system (e.g. UTM) in order to properly analyze the geometry. 
 
