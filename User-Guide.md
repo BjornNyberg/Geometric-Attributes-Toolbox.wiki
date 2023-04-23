@@ -141,7 +141,7 @@ https://user-images.githubusercontent.com/37108459/233858896-5c259e9a-b45c-4415-
 
 ##  Linestring Tools
 ### 1. Directional Centerline
-See polygon tools step 3 for an example.
+This tool will orient all centerlines in the same direction. This may be achieved by providing a point that describes the regional starting area for each centerline. Alternatively, another centerline can be used to describe the direction to calculate distance as well provide the starting distance in relation to the reference centerline. See polygon tools step 3 for an example.
 
 ### 2. Sinuosity
 For each linestring, this tool will calculate the sinuosity as distance/shortest pathway. In the video below, sinuosity is measured for the manually drawn centerlines along the same Congo River used in the previous example. 
