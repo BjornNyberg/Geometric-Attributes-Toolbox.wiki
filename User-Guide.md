@@ -35,7 +35,7 @@ To analyze the centerlines and all possible paths from start to endpoint along t
     4. Simplify Vertex Spacing -> 0.0
     5. Densify Vertex Spacing - 250.0
 
-***_Note - This step may take some time to complete. If it takes to long, consider using the simplify vertex spacing and/or reduce the densify vertex spacing!_***
+***_Note - This step may take some time to complete. If it takes too long, consider using the simplify vertex spacing and/or reduce the densify vertex spacing!_***
 
 ![Media1_AdobeExpress](https://user-images.githubusercontent.com/37108459/233857421-6e4cee17-5665-4632-b561-0e4b9cf90fa0.gif)
 
