@@ -25,7 +25,7 @@ Once downloaded, drag and drop the contents within the QGIS map.
 
 This tutorial will show a few steps needed to derive geometrical information from polygons. To use rasters datasets to define centerlines then check out these [tools](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Raster-Tools). 
 
-### 1. River Polygon Centerlines
+### 1. River Polygon Tools
 
 To analyze the centerlines and all possible paths from start to endpoint along the Congo River polygon, we will use the 'All' function within the 'Centerlines' tool found under the Polygons tab. For the different centerline options, please check out this [link](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Polygon-Tools#centerlines). For now, we will use the following options:
 
@@ -147,6 +147,10 @@ The resulting attribute table of the output will contain an ORIG_ID field that i
 ***_Note - A tolerance is needed to create an intersected region between the two adjacent polygons. The shared perimeter between two polygon is thus an estimate calculated based on the intersected length of the polygons divided by two._***
 
 https://user-images.githubusercontent.com/37108459/233858896-5c259e9a-b45c-4415-b19f-334221d32fa3.mp4
+
+##  Linestring Tools
+
+## Raster Tools
 
 
 
