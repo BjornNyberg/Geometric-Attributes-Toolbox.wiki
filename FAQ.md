@@ -1,5 +1,4 @@
-## **Centerlines**
-What are the different options for the Centerlines tool?
+## What are the different options for the Centerlines tool?
 
 Please refer to the [user guide](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/README.pdf) for additional examples.
 The dataset below is one example from OpenStreetMap containing one dissolve polygon representing roads of London. The centerlines tool script has the following options:
