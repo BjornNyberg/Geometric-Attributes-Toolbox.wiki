@@ -1,19 +1,10 @@
-# Tools
-The tools available in the Geometric Attributes plugin are seperated into three different categories of Linestring, Polygon and Raster tools. Each toolbox is designed to create centerlines and define attributes along centerlines to describe geometries of features (e.g. width, sinuosity, adjacency). These tools are:
-
-[Line Tools](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Line-Tools) - Linestring tools including directional centerline, sinuosity and tortuosity.
-
-[Polygon Tools](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Polygon-Tools) - Polygon tools including centerlines, adjacency and geometric attributes (width and deviation). 
-
-[Raster Tools](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Raster-Tools) - Raster tools including centerline creation, transects and thresholding.
-
-# User Guide
+# Background
 
 Make sure to first install the Geometric Attributes plugin for QGIS which is explained in detail [here](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Installation). To use the Geometric Attributes toolbox, it is important that the dataset is in a projected coordinate system (e.g. UTM) in order to properly analyze the geometry. 
 
 If you require any additional help, please do not hestiate to ask.    
 
-***_Note - This user guide is a work in progress and currently only available for the polygon tools. For a more complete user guide and additional background, please refer to the old user guide as well available [here](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/README.pdf)._***                     
+***_Note - This user guide is a work in progress. For additional background, please refer to the old user guide as well available [here](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/README.pdf)._***                     
 
 ## Download Example Dataset
 
