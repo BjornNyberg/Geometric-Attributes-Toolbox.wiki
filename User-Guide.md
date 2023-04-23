@@ -1,5 +1,5 @@
 # Tools
-The tools available in the Geometric Attributes plugin are seperated into three different categories of Linestring, Polygon and Raster tools. 
+The tools available in the Geometric Attributes plugin are seperated into three different categories of Linestring, Polygon and Raster tools. Each toolbox is designed to create centerlines and define attributes along centerlines to describe geometries of features (e.g. width, sinuosity, adjacency). These tools are:
 
 [Line Tools](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Line-Tools) - Linestring tools including directional centerline, sinuosity and tortuosity.
 
