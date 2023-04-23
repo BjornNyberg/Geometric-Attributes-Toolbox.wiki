@@ -170,17 +170,25 @@ Tortuosity will calculate the distance along a line from a start and end point. 
 
 https://user-images.githubusercontent.com/37108459/233870264-fad1efb8-9451-452c-a9c9-bdc7f5b5b8f0.mp4
 ### 6. Transects By Distance
-To create regularlly spaced transects along any centerline, the 'Transects by Distance' tool will achieve this goal.
+To create regularlly spaced transects along any centerline, the 'Transects by Distance' tool will achieve this goal. Here we will use the following parameters:
 
+    1. Centerlines -> Distance Along Centerline (Step 3)
+    2. Transect Width -> 1000
+    2. Sampling Distance -> 1000
+    3. Vertex Density -> 100
 
-https://user-images.githubusercontent.com/37108459/233870268-3ec977e6-c3c1-4c8a-b961-caaf67148b7a.mp4
+This will create a transect roughly every 1 km that is 1 km wide to either side of the centerline (e.g. 2 km width in total). It is always advisable to have the vertex density lower than the sampling distance to ensure that the angle and desired sampling is achieved. 
+https://user-images.githubusercontent.com/37108459/233870276-893e2691-d473-418f-b33a-8f8fb5e84eca.mp4
 
 
 ## Raster Tools
 ### 1. Thresholding
 ### 2. Centerlines
-https://user-images.githubusercontent.com/37108459/233870276-893e2691-d473-418f-b33a-8f8fb5e84eca.mp4
+Create a centerline to be used with the Polygon or Linestring tools based on a binary raster image. This binary raster image may be created by using the thresholding tool mentioned in step 1. The example in the video below is shown from the Congo River for demonstrate purpose and was created by using the original Congo River polygon and converting it to a raster. Different centerline tools and parameters are available, please check the scikit [manual](https://scikit-image.org/docs/dev/auto_examples/edges/plot_skeleton.html) which this tool is based on. 
+
+https://user-images.githubusercontent.com/37108459/233870268-3ec977e6-c3c1-4c8a-b961-caaf67148b7a.mp4
 ### 3. Sample Transects
+
 
 https://user-images.githubusercontent.com/37108459/233870275-d9a88101-c676-473a-b6b4-e0936a227f13.mp4
 
