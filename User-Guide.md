@@ -166,9 +166,10 @@ Merge Linestrings will do the opposite of the explode function and merge linestr
 
 ### 5. Tortuosity
 
-Tortuosity will calculate the distance along a line from a start and end point. The difference to the shortest path defines the tortuosity of the line. If the start and end point do not occur directly on the line, the algorithm will choose the closest vertex. 
+Tortuosity will calculate the distance along a line from a start and end point. The difference to the shortest path defines the tortuosity of the line. If the start and end point do not occur directly on the line, the algorithm will choose the closest vertex. The start and end point for the example shown below were manually digitized. 
 
 https://user-images.githubusercontent.com/37108459/233870264-fad1efb8-9451-452c-a9c9-bdc7f5b5b8f0.mp4
+
 ### 6. Transects By Distance
 To create regularlly spaced transects along any centerline, the 'Transects by Distance' tool will achieve this goal. Here we will use the following parameters:
 
@@ -183,26 +184,40 @@ This will create a transect roughly every 1 km that is 1 km wide to either side 
 https://user-images.githubusercontent.com/37108459/233870268-3ec977e6-c3c1-4c8a-b961-caaf67148b7a.mp4
 
 ## Raster Tools
-### 1. Thresholding
-
-Thresholding is used to create a binary image for use in centerline (skeletal) representations (e.g. step #2). Based on the scikit-image package, please refer to the user manual available [here](https://scikit-image.org/docs/dev/auto_examples/segmentation/plot_thresholding.html) for more information about the parameters. 
- 
-![](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/Example.png)
-
-### 2. Centerlines
-Create a centerline to be used with the Polygon or Linestring tools based on a binary raster image. This binary raster image may be created by using the thresholding tool mentioned in step 1. The example in the video below is shown from the Congo River for demonstrate purpose and was created by using the original Congo River polygon and converting it to a raster. Different centerline tools and parameters are available, please check the scikit-image [manual](https://scikit-image.org/docs/dev/auto_examples/edges/plot_skeleton.html) which this tool is based on. 
+### 1. Centerlines
+Create a centerline to be used with the Polygon or Linestring tools based on a binary raster image. The example in the video below is shown from the Congo River for demonstrate purpose and was created by using the original Congo River polygon and converting it to a raster ('rasterize' tool). Different centerline tools and parameters are available, please check the scikit-image [manual](https://scikit-image.org/docs/dev/auto_examples/edges/plot_skeleton.html). For the purpose of this example, simply use the default values.
 
 https://user-images.githubusercontent.com/37108459/233870275-d9a88101-c676-473a-b6b4-e0936a227f13.mp4
 
-### 3. Sample Transects
+***_Note - The 'Thresholding' tool is used to create a binary image for use in centerline (skeletal) representations (e.g. step #1). This option is not part of the user guide but the image below shows an example of an RGB image converted to a binary image that may be used for centerline classifications.  Based on the scikit-image package, please refer to the user manual available [here](https://scikit-image.org/docs/dev/auto_examples/segmentation/plot_thresholding.html) for more information about the parameters._***
+ 
+![](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/Example.png) 
 
-This tool can be used to sample raster datasets at the end vertex of every linestring segment. As such it may be important to use the QGIS 'explode tool' or 'Distance Along Centerline' tool in step 3 of the Linestring toolbox to create multiple linestring segments. In the video below, the 'Distance Along Centerline' tool is used on the transects created earlier step 6 of the Linestring toolbox tutorial. This created multiple line segments that subsequently can be sampled by the 'Sample Transects' tool using the following parameters.
+### 2. Sample Transects
+
+This tool can be used to sample raster datasets at the end vertex of every linestring segment. As such it may be important to use the QGIS 'explode tool' or 'Distance Along Centerline' tool in step 3 of the Linestring toolbox to create multiple linestring segments. In the video below, the 'Distance Along Centerline' tool is used on the transects created earlier step 6 of the Linestring toolbox tutorial. This created multiple line segments every 100 meters along each transect which is subsequently sampled against the Congo River raster dataset by the 'Sample Transects' tool using the following parameters.
 
     1. Transects -> Transects (or Distance Along Centerline output)
     2. Raster -> Congo River
 
+The results in the example below will show a -1 value for a mid-channel bar and a 1 for the active river channel. 
 
 https://user-images.githubusercontent.com/37108459/233870276-893e2691-d473-418f-b33a-8f8fb5e84eca.mp4
 
+### 3. Plot Transects
+
+Once the transects have been sampled, we can plot the data against the distance calculated previously by the 'Distance Along Centerline' tool. To accomplish this we will use the [Data Plotly](https://github.com/ghtmtt/DataPlotly) plugin available through the Plugin Manager. Use the following steps:
+
+    1. Select one transect line using the selection tool
+    2. Open Data Plotly
+    3. Select 'Scatter Plot' for the Plot type
+    4. Select the 'Sampled Transects' layer
+    5. Select 'Use only selected features' checkbox
+    6. Select 'Distance' for the x axis and 'rvalue_1' for the y axis. 
+    7. Click 'Create Plot'
+
+This plot shows where we identify a river verus a mid-channel bar for the selected transect of the Congo River. 
+
+https://user-images.githubusercontent.com/37108459/233956750-5b7e180a-4c7a-4853-91cf-8bc8aa02c13f.mp4
 
 
