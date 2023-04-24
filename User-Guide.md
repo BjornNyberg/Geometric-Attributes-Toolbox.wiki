@@ -10,7 +10,7 @@ If you require any additional help, please check the [FAQ](https://github.com/Bj
 
 For this example, we will use the Congo River dataset available for download [here](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/KZDJEL) that was shown in the original [article](https://www.researchgate.net/profile/Bjoern_Nyberg/publication/279520204_Geometric_Attribute_and_Shape_Characterization_of_Modern_Depositional_Elements_A_Quantitative_GIS_Method_for_Empirical_Analysis/links/56f2aa1408ae354d162af6be/Geometric-Attribute-and-Shape-Characterization-of-Modern-Depositional-Elements-A-Quantitative-GIS-Method-for-Empirical-Analysis.pdf). This dataset contains two files, 1) the 'Congo Bars' that maps the extent of 2164 mid channel bars as individual polygons, and 2) the 'Congo River' that shows the delineation of the multi-threaded Congo River. 
 
-Once downloaded, drag and drop the contents within the QGIS map. This tutorial will show a few steps needed to derive geometrical information from polygons, linestrings or raster datasets.
+Once downloaded, drag and drop the contents within the QGIS map. This tutorial will show a few steps needed to derive geometrical information from polygons, linestrings or raster datasets. Use the navigation menu to the right to find the relevant section. 
 
 ##  Polygon Tools
 ### 1. River Polygon Tools
