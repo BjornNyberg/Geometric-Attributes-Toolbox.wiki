@@ -155,10 +155,18 @@ We have now created a blank new shapefile that we can use to digitze geometries.
     2. Select 'Add Line Feature' button 
     3. Select 'Add Snapping'
     4. Draw the line geometry by left clicking
-    5. Right click to end the line shape and type 1 in the id field.
+    5. Right click to end the line shape and press OK.
     6. Select 'Toggle Editing' button and save your edits.
 
-We have now created a centerline representing the Congo River with an ID value of 1. The ID field is important 
+We have now created a centerline representing the Congo River! 
+
+***_Important - If you want to use a manually defined centerline for the geometric attributes tool, the dataset requires an ID field that is case sensitive! The ID field of the centerline must also match the ID of the polygon._***
+
+https://user-images.githubusercontent.com/37108459/233963553-f141ab39-a37a-41fa-a9e9-90821e98d598.mp4
+
+
+
+
 
 ### 2. Sinuosity
 For each linestring, this tool will calculate the sinuosity as distance/shortest pathway. In the video below, sinuosity is measured for the manually drawn centerlines along the same Congo River used in the previous example. 
