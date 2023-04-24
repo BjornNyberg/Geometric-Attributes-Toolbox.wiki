@@ -180,7 +180,7 @@ This will calculate distance along the centerline every 1 km and the resulting o
 https://user-images.githubusercontent.com/37108459/233870262-915a40e2-996c-4f81-a4e7-cf60bfa9a23a.mp4
 
 ### 4. Merge Linestrings
-Merge Linestrings will do the opposite of the explode function and merge linestring together that share a common end and start point. Summary statistics of the merged lines can be performed (min, max, mean, range, sum, all) that may be useful to analyze the grouped results.
+Merge Linestrings will do the opposite of the explode function and merge linestring together that share a common end and start point. Summary statistics of the merged lines can be performed (min, max, mean, range, sum, all) that may be useful to analyze the grouped results. Test it out on the newly created 'Distance Along Centerline' output created in step #3. 
 
 ***_Note - This tool will not merge lines that have multiple intersections._***
 
