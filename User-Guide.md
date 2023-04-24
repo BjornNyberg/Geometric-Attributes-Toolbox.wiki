@@ -207,16 +207,29 @@ This will create a transect roughly every 1 km that is 1 km wide to either side 
 https://user-images.githubusercontent.com/37108459/233870268-3ec977e6-c3c1-4c8a-b961-caaf67148b7a.mp4
 
 ## Raster Tools
-### 1. Centerlines
-Create a centerline to be used with the Polygon or Linestring tools based on a binary raster image. The example in the video below is shown from the Congo River for demonstrate purpose and was created by using the original Congo River polygon and converting it to a raster ('rasterize' tool). Different centerline tools and parameters are available, please check the scikit-image [manual](https://scikit-image.org/docs/dev/auto_examples/edges/plot_skeleton.html). For the purpose of this example, simply use the default values.
+### 1. Create a binary image
+Here we will first create a binary raster image that is suitable for creating centerlines. To accomplish this we will use the 'rasterize' tool that can be found by searching in the Processing Toolbox. Use the following parameters:
+
+    1. Input layer - CongoRiver (polygons)
+    2. A fixed value to burn -> 1
+    3. Output raster size units -> Georeferenced units
+    4. Width/Horizontal resolution -> 100
+    5. Height/Vertical resolution -> 100
+    6. Output extent -> Calculate from Layer -> CongoRiver (polygons)
+    7. Press Run
+
+***_Note - The 'Thresholding' tool may be used to automatically create a binary raster from an RGB image. This option is not part of the user guide and is based on the scikit-image package - please refer to the user manual available [here](https://scikit-image.org/docs/dev/auto_examples/segmentation/plot_thresholding.html) for more information about the parameters._***
+
+https://user-images.githubusercontent.com/37108459/233966858-6daf59cf-6396-4abc-bf4b-5ee5042f9266.mp4
+
+
+
+### 2. Centerlines
+Create a centerline based on the binary raster image. Different centerline tools and parameters are available, please check the scikit-image [manual](https://scikit-image.org/docs/dev/auto_examples/edges/plot_skeleton.html) for more detail. For the purpose of this example, simply use the default values.
 
 https://user-images.githubusercontent.com/37108459/233870275-d9a88101-c676-473a-b6b4-e0936a227f13.mp4
 
-***_Note - The 'Thresholding' tool is used to create a binary image for use in centerline (skeletal) representations (e.g. step #1). This option is not part of the user guide but the image below shows an example of an RGB image converted to a binary image that may be used for centerline classifications.  Based on the scikit-image package, please refer to the user manual available [here](https://scikit-image.org/docs/dev/auto_examples/segmentation/plot_thresholding.html) for more information about the parameters._***
- 
-![](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/blob/master/Datasets/Example.png) 
-
-### 2. Sample Transects
+### 3. Sample Transects
 
 This tool can be used to sample raster datasets at the end vertex of every linestring segment. As such it may be important to use the QGIS 'explode tool' or 'Distance Along Centerline' tool in step 3 of the Linestring toolbox to create multiple linestring segments. In the video below, the 'Distance Along Centerline' tool is used on the transects created earlier step 6 of the Linestring toolbox tutorial. This created multiple line segments every 100 meters along each transect which is subsequently sampled against the Congo River raster dataset by the 'Sample Transects' tool using the following parameters.
 
@@ -227,7 +240,7 @@ The results in the example below will show a -1 value for a mid-channel bar and 
 
 https://user-images.githubusercontent.com/37108459/233870276-893e2691-d473-418f-b33a-8f8fb5e84eca.mp4
 
-### 3. Plot Transects
+### 4. Plot Transects
 
 Once the transects have been sampled, we can plot the data against the distance calculated previously by the 'Distance Along Centerline' tool. To accomplish this we will use the [Data Plotly](https://github.com/ghtmtt/DataPlotly) plugin available through the Plugin Manager. Use the following steps:
 
