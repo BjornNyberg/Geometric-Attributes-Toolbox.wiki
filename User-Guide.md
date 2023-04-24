@@ -169,7 +169,7 @@ https://user-images.githubusercontent.com/37108459/233963553-f141ab39-a37a-41fa-
 
 
 ### 2. Sinuosity
-For each linestring, this tool will calculate the sinuosity as distance/shortest pathway. In the video below, sinuosity is measured for the manually drawn centerlines along the same Congo River used in the previous example. 
+For each linestring, this tool will calculate the sinuosity as distance/shortest pathway. In the video below, sinuosity is measured for the manually drawn centerlines along the same Congo River defined in the previous example. 
 
 ### 3. Distance Along Centerline
 The distance along centerline tool can be used to define a distance field for a manually interpreted centerline. In this case try the following parameters:
