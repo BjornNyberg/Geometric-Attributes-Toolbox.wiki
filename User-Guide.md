@@ -140,8 +140,25 @@ The resulting attribute table of the output will contain an ORIG_ID field that i
 https://user-images.githubusercontent.com/37108459/233858896-5c259e9a-b45c-4415-b19f-334221d32fa3.mp4
 
 ##  Linestring Tools
-### 1. Directional Centerline
-This tool will orient all centerlines in the same direction. This may be achieved by providing a point that describes the regional starting area for each centerline. Alternatively, another centerline can be used to describe the direction to calculate distance as well provide the starting distance in relation to the reference centerline. See polygon tools step 3 for an example.
+### 1. Create a new centerline
+We may want to perform geometrical analyses on a manually defined centerline or a previously defined centerline. To demonstrate this scenario, we will create our own centerline for the Congo River dataset using the following steps:
+
+    1. Select Layer -> Create Layer -> New Shapefile Layer...
+    2. Choose a File name
+    3. Geometry type -> LineString
+    4. Coordinate System - ESRI:54034 - World_Cylindrical_Equal_Area
+    5. Press OK
+
+We have now created a blank new shapefile that we can use to digitze geometries. Use the following options:
+
+    1. Select 'Toggle Editing' button
+    2. Select 'Add Line Feature' button 
+    3. Select 'Add Snapping'
+    4. Draw the line geometry by left clicking
+    5. Right click to end the line shape and type 1 in the id field.
+    6. Select 'Toggle Editing' button and save your edits.
+
+We have now created a centerline representing the Congo River with an ID value of 1. The ID field is important 
 
 ### 2. Sinuosity
 For each linestring, this tool will calculate the sinuosity as distance/shortest pathway. In the video below, sinuosity is measured for the manually drawn centerlines along the same Congo River used in the previous example. 
@@ -157,8 +174,6 @@ This will calculate distance along the centerline every 1 km and the resulting o
 
 https://user-images.githubusercontent.com/37108459/233870262-915a40e2-996c-4f81-a4e7-cf60bfa9a23a.mp4
 
-***_Note - The algorithm is case sensitive and the vector layer containing the centerlines must not have an id field in lower case!_***
- 
 ### 4. Merge Linestrings
 Merge Linestrings will do the opposite of the explode function and merge linestring together that share a common end and start point. Summary statistics of the merged lines can be performed (min, max, mean, range, sum, all) that may be useful to analyze the grouped results.
 
@@ -166,7 +181,7 @@ Merge Linestrings will do the opposite of the explode function and merge linestr
 
 ### 5. Tortuosity
 
-Tortuosity will calculate the distance along a line from a start and end point. The difference to the shortest path defines the tortuosity of the line. If the start and end point do not occur directly on the line, the algorithm will choose the closest vertex. The start and end point for the example shown below were manually digitized. 
+Tortuosity will calculate the distance along a line from a start and end point. The difference to the shortest path defines the tortuosity of the line. If the start and end point do not occur directly on the line, the algorithm will choose the closest vertex. The start and end point for the example shown below were manually digitized using the same step in #1 but for a point geometry. 
 
 https://user-images.githubusercontent.com/37108459/233870264-fad1efb8-9451-452c-a9c9-bdc7f5b5b8f0.mp4
 
