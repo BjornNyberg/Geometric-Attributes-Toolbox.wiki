@@ -225,18 +225,18 @@ https://user-images.githubusercontent.com/37108459/233966858-6daf59cf-6396-4abc-
 
 
 ### 2. Centerlines
-Create a centerline based on the binary raster image. Different centerline tools and parameters are available, please check the scikit-image [manual](https://scikit-image.org/docs/dev/auto_examples/edges/plot_skeleton.html) for more detail. For the purpose of this example, simply use the default values.
+Create a centerline based on the binary raster image. Different centerline tools and parameters are available, please check the scikit-image [manual](https://scikit-image.org/docs/dev/auto_examples/edges/plot_skeleton.html) for more detail. For the purpose of this example, simply use the default values for the Centerlines (skeletonize) tool available in the Raster toolbox.
 
 https://user-images.githubusercontent.com/37108459/233870275-d9a88101-c676-473a-b6b4-e0936a227f13.mp4
 
 ### 3. Sample Transects
 
-This tool can be used to sample raster datasets at the end vertex of every linestring segment. As such it may be important to use the QGIS 'explode tool' or 'Distance Along Centerline' tool in step 3 of the Linestring toolbox to create multiple linestring segments. In the video below, the 'Distance Along Centerline' tool is used on the transects created earlier step 6 of the Linestring toolbox tutorial. This created multiple line segments every 100 meters along each transect which is subsequently sampled against the Congo River raster dataset by the 'Sample Transects' tool using the following parameters.
+This tool can be used to sample raster datasets at the end vertex of every linestring segment. As such it may be important to use the QGIS 'explode tool' or 'Distance Along Centerline' tool in step 3 of the Linestring toolbox to create multiple linestring segments. In the video below, the 'Distance Along Centerline' tool is used on the transects created earlier in step 6 of the Linestring toolbox tutorial. This created multiple line segments every 100 meters along each transect which is subsequently sampled against the Congo River raster dataset by the 'Sample Transects' tool using the following parameters.
 
     1. Transects -> Transects (or Distance Along Centerline output)
     2. Raster -> Congo River
 
-The results in the example below will show a -1 value for a mid-channel bar and a 1 for the active river channel. 
+The results in the example below will show a -1 value for a mid-channel bar and a 1 for the active river channel for the rvalue_1 attribute. If there are multiple bands in the raster being sampled the naming convention will follow rvalue_x.
 
 https://user-images.githubusercontent.com/37108459/233870276-893e2691-d473-418f-b33a-8f8fb5e84eca.mp4
 
@@ -252,7 +252,7 @@ Once the transects have been sampled, we can plot the data against the distance 
     6. Select 'Distance' for the x axis and 'rvalue_1' for the y axis. 
     7. Click 'Create Plot'
 
-This plot shows where we identify a river verus a mid-channel bar for the selected transect of the Congo River. 
+This plot shows where we identify a river verus a mid-channel bar for the selected transect of the Congo River.
 
 https://user-images.githubusercontent.com/37108459/233956750-5b7e180a-4c7a-4853-91cf-8bc8aa02c13f.mp4
 
