@@ -1,6 +1,6 @@
 # Background
 
-Make sure to first install the Geometric Attributes plugin for QGIS which is explained in detail [here](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Installation). To use the Geometric Attributes toolbox, it is important that the dataset is in a projected coordinate system (e.g. UTM) in order to properly analyze the geometry. 
+Make sure to first install the Geometric Attributes plugin for QGIS which is explained in detail [here](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Installation). To use the Geometric Attributes toolbox, it is important that the dataset are in a projected coordinate system (e.g. UTM) in order to properly analyze the geometry. 
 
 If you require any additional help, please check the [FAQ](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/FAQ) and closed [issues](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/issues?q=is%3Aissue+is%3Aclosed) section before posting a new issue or email. 
 
@@ -10,12 +10,9 @@ If you require any additional help, please check the [FAQ](https://github.com/Bj
 
 For this example, we will use the Congo River dataset available for download [here](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/KZDJEL) that was shown in the original [article](https://www.researchgate.net/profile/Bjoern_Nyberg/publication/279520204_Geometric_Attribute_and_Shape_Characterization_of_Modern_Depositional_Elements_A_Quantitative_GIS_Method_for_Empirical_Analysis/links/56f2aa1408ae354d162af6be/Geometric-Attribute-and-Shape-Characterization-of-Modern-Depositional-Elements-A-Quantitative-GIS-Method-for-Empirical-Analysis.pdf). This dataset contains two files, 1) the 'Congo Bars' that maps the extent of 2164 mid channel bars as individual polygons, and 2) the 'Congo River' that shows the delineation of the multi-threaded Congo River. 
 
-Once downloaded, drag and drop the contents within the QGIS map.
+Once downloaded, drag and drop the contents within the QGIS map. This tutorial will show a few steps needed to derive geometrical information from polygons, linestrings or raster datasets.
 
 ##  Polygon Tools
-
-This tutorial will show a few steps needed to derive geometrical information from polygons. To use rasters datasets to define centerlines then check out these [tools](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/Raster-Tools). 
-
 ### 1. River Polygon Tools
 
 To analyze the centerlines and all possible paths from start to endpoint along the Congo River polygon, we will use the 'All' function within the 'Centerlines' tool found under the Polygons tab. For the different centerline options, please check out this [link](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/FAQ#what-are-the-different-options-for-the-centerlines-tool). For now, we will use the following options:
