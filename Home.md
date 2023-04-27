@@ -1,6 +1,6 @@
 ## Welcome to the Geometric Attributes wiki!
 
-This wiki page contains up-to-date information regarding the user-guide and examples of the Geometric Attributes toolbox. _NB - Please note that the current user guide is not updated to the latest Geometric Attributes QGIS release._
+This wiki page contains up-to-date information regarding the user-guide and examples of the Geometric Attributes toolbox.
 
 Please use one of the links below to get started!
 
