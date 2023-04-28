@@ -1,7 +1,7 @@
 ## Installation
 
 1. **Download and install QGIS**  from the official [website.](https://qgis.org/)
-2. **Run the QGIS application.** If you have admin access, right-click -> "Run as administrator".
+2. **Open the QGIS application.**
 3. **Install Geometric Attributes via the Plugin Manager.** Plugins -> Manage and Install Plugins... -> search "Geometric Attributes" -> Install Plugin. 
 4. **Activate the Processing Toolbox.** View -> Panels -> Processing Toolbox Panel. 
 
