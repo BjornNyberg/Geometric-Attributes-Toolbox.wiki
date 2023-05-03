@@ -260,6 +260,8 @@ To use the SAM model requires first an installation of the [segment-geospatial](
 If manually installing, the checkpoints need to be downloaded and saved within the Geometric Attributes plugin found at ~QGIS3\profiles\default\python\plugins\geometric_attributes. The files can be downloaded from:
 
     https://dl.fbaipublicfiles.com/segment_anything/sam_vit_h_4b8939.pth
+    https://dl.fbaipublicfiles.com/segment_anything/sam_vit_l_0b3195.pth
+    https://dl.fbaipublicfiles.com/segment_anything/sam_vit_b_01ec64.pth
 
 ***_Note - The checkpoint files are large (~4gb) and may take several minutes (10+) to download! The configure tool will cause the QGIS interface to become unresponsive during that time._***
 
@@ -267,7 +269,7 @@ https://user-images.githubusercontent.com/37108459/235864757-e3e7bb1c-0f32-4311-
 
 Once the tool is configured, the SAM tool can be used on geospatial images within QGIS! A few caveats of the tools that are important to note. 
 
-1 ) First the input image needs to be a 3 Band RGB image and 8bit. One method to convert an image to the required input is to utilize the gdal_translate tool available in the processing toolbox in QGIS. The ‘-scale min max’ option under ‘Additional command-line parameters’ is a useful to scale the input to the require 8 bit range. Remember to select ‘Byte’ as the ‘Output data type’. 
+1 ) First the input image needs to be a 3 Band RGB image and 8bit. One method to convert an image to the required input is to utilize the gdal_translate tool available in the processing toolbox in QGIS. The ‘-scale min max’ option under ‘Additional command-line parameters’ is useful to scale the input to the require 8 bit range. Remember to select ‘Byte’ as the ‘Output data type’. 
 
 2) The advanced parameters dropdown menu provides additional parameters to fine tune the model. The impact of each parameter on the resulting classification are not quite clear yet but these [notebooks](https://github.com/facebookresearch/segment-anything/tree/main/notebooks) may provide a few hints. I hope that the tool may be of some help! 
 
