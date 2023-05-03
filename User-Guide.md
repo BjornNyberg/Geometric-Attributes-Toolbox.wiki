@@ -257,7 +257,7 @@ https://user-images.githubusercontent.com/37108459/233956750-5b7e180a-4c7a-4853-
 ### 5. Segment Anything Model (SAM) 
 To use the SAM model requires first an installation of the [segment-geospatial](https://pypi.org/project/segment-geospatial/) python module and the checkpoints that represent Meta's trained model. Given the numerous dependencies of the segment-geospatial package (GDAL, rasterio, pytorch to name a few), this may be difficult and may require manual installation. However, the configure tool available in the Geometric Attributes toolbox has been designed to aid this process. The Landsat 9 example below is courtesy of the USGS and can be downloaded from the [Earth Explorer](https://earthexplorer.usgs.gov/).
 
-If manually installing, the checkpoints need to be downloaded and saved within the checkpoints folder of the Geometric Attributes plugin found at ~QGIS3\profiles\default\python\plugins\geometric_attributes. The files can be downloaded from:
+If manually installing, the checkpoints need to be downloaded and saved within the Geometric Attributes plugin found at ~QGIS3\profiles\default\python\plugins\geometric_attributes. The files can be downloaded from:
 
     https://dl.fbaipublicfiles.com/segment_anything/sam_vit_h_4b8939.pth
 
