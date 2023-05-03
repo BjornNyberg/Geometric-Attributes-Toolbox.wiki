@@ -263,7 +263,7 @@ If manually installing, the checkpoints need to be downloaded and saved as check
     https://dl.fbaipublicfiles.com/segment_anything/sam_vit_l_0b3195.pth
     https://dl.fbaipublicfiles.com/segment_anything/sam_vit_b_01ec64.pth
 
-***_Note - The checkpoint files are large and may take several minutes (10+) to download!_***
+***_Note - The checkpoint files are large (~4gb) and may take several minutes (10+) to download!_***
 
 https://user-images.githubusercontent.com/37108459/235864757-e3e7bb1c-0f32-4311-9260-915999dfd61f.mp4
 
