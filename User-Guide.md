@@ -260,8 +260,6 @@ To use the SAM model requires first an installation of the [segment-geospatial](
 If manually installing, the checkpoints need to be downloaded and saved within the checkpoints folder of the Geometric Attributes plugin found at ~QGIS3\profiles\default\python\plugins\geometric_attributes. The files can be downloaded from:
 
     https://dl.fbaipublicfiles.com/segment_anything/sam_vit_h_4b8939.pth
-    https://dl.fbaipublicfiles.com/segment_anything/sam_vit_l_0b3195.pth
-    https://dl.fbaipublicfiles.com/segment_anything/sam_vit_b_01ec64.pth
 
 ***_Note - The checkpoint files are large (~4gb) and may take several minutes (10+) to download! The configure tool will cause the QGIS interface to become unresponsive during that time._***
 
