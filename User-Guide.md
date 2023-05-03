@@ -254,3 +254,21 @@ This plot shows where we identify a river verus a mid-channel bar for the select
 https://user-images.githubusercontent.com/37108459/233956750-5b7e180a-4c7a-4853-91cf-8bc8aa02c13f.mp4
 
 
+### 5. Segment Anything Model (SAM) 
+To use the SAM model requires first an installation of the [segment-geospatial](https://pypi.org/project/segment-geospatial/) python module and the checkpoints that represent Meta's trained model. Given the numerous dependencies of the segment-geospatial package (GDAL, rasterio, pytorch to name a few), this may be difficult and may require manual installation. However, the configure tool available in the Geometric Attributes toolbox has been designed to aid this process. The Landsat 9 example below is courtesy of the USGS and can be downloaded from the [Earth Explorer](https://earthexplorer.usgs.gov/).
+
+If manually installing, the checkpoints need to be downloaded and saved as checkpoints.pth within the Geometric Attributes folder found at ~QGIS3\profiles\default\python\plugins\geometric_attributes on a windows machine. can be downloaded at:
+
+    https://dl.fbaipublicfiles.com/segment_anything/sam_vit_h_4b8939.pth
+    https://dl.fbaipublicfiles.com/segment_anything/sam_vit_l_0b3195.pth
+    https://dl.fbaipublicfiles.com/segment_anything/sam_vit_b_01ec64.pth
+
+Once the tool is configured, the SAM tool can be used on geospatial images within QGIS! A few caveats of the tools that are important to note. 
+
+1 ) First the input image needs to be a 3 Band RGB image and 8bit. One method to convert an image to the required input is to utilize the gdal_translate tool available in the processing toolbox in QGIS. The ‘-scale min max’ option under ‘Additional command-line parameters’ is a useful to scale the input to the require 8 bit range. Remember to select ‘Byte’ as the ‘Output data type’. 
+
+2) The advanced parameters dropdown menu provides additional parameters to fine tune the model. The impact of each parameter on the resulting classification are not quite clear yet but these [notebooks](https://github.com/facebookresearch/segment-anything/tree/main/notebooks) may provide a few hints. I hope that the tool may be of some help! 
+
+_TIP – If you open the python console in QGIS before running the SAM script, you will see a progress bar reported in the python console._
+
+
