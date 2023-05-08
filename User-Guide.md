@@ -273,7 +273,7 @@ https://user-images.githubusercontent.com/37108459/236919260-c4aee8b6-eebb-44e0-
 
 Once the tool is configured, the SAM tool can be used on geospatial images within QGIS! A few caveats of the tools that are important to note. 
 
-1 ) First the input image needs to be a 3 Band RGB image and 8bit. One method to convert an image to the required input is to utilize the gdal_translate tool available in the processing toolbox in QGIS. The ‘-scale min max’ option under ‘Additional command-line parameters’ is useful to scale the input to the require 8 bit range. Remember to select ‘Byte’ as the ‘Output data type’. 
+1) First the input image needs to be a 3 Band RGB image and 8bit. One method to convert an image to the required input is to utilize the gdal_translate tool available in the processing toolbox in QGIS. The ‘-scale min max’ option under ‘Additional command-line parameters’ is useful to scale the input to the require 8 bit range. Remember to select ‘Byte’ as the ‘Output data type’. 
 
 2) The advanced parameters dropdown menu provides additional parameters to fine tune the model. The impact of each parameter on the resulting classification are not quite clear yet but these [notebooks](https://github.com/facebookresearch/segment-anything/tree/main/notebooks) may provide a few hints. 
 
