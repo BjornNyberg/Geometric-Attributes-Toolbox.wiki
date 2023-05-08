@@ -255,7 +255,7 @@ https://user-images.githubusercontent.com/37108459/233956750-5b7e180a-4c7a-4853-
 
 ## Segment Anything Model
 ### 1. Installation
-To use the SAM model requires first an installation of the [segment-geospatial](https://pypi.org/project/segment-geospatial/) python module and the checkpoints that represent Meta's trained model. Given the numerous dependencies of the segment-geospatial package (GDAL, rasterio, pytorch to name a few), this may be difficult and may require manual installation. However, the configure tool available in the Geometric Attributes toolbox has been designed to aid this process. The Landsat 9 example below is courtesy of the USGS and can be downloaded from the [Earth Explorer](https://earthexplorer.usgs.gov/).
+To use the SAM model requires first an installation of the [segment-geospatial](https://pypi.org/project/segment-geospatial/) python module and the checkpoints that represent Meta's trained model. Given the numerous dependencies of the segment-geospatial package (GDAL, rasterio, pytorch to name a few), this may be difficult and may require manual installation. However, the configure tool available in the Geometric Attributes toolbox has been designed to aid this process. 
 
 If manually installing, the checkpoints need to be downloaded and saved within the Geometric Attributes plugin found at ~QGIS3\profiles\default\python\plugins\geometric_attributes. The files can be downloaded from:
 
@@ -269,7 +269,7 @@ https://user-images.githubusercontent.com/37108459/236919260-c4aee8b6-eebb-44e0-
 
 ### 2. Segment Anything Model
 
-Once the tool is configured, the SAM tool can be used on geospatial images within QGIS! A few caveats of the tools that are important to note. 
+Once the tool is configured, the SAM tool can be used on geospatial images within QGIS! The Landsat 9 example below is courtesy of the USGS and can be downloaded from the [Earth Explorer](https://earthexplorer.usgs.gov/). A few caveats of the tools that are important to note. 
 
 1) First the input image needs to be a 3 Band RGB image and 8bit. One method to convert an image to the required input is to utilize the gdal_translate tool available in the processing toolbox in QGIS. The ‘-scale min max’ option under ‘Additional command-line parameters’ is useful to scale the input to the require 8 bit range. Remember to select ‘Byte’ as the ‘Output data type’. 
 
