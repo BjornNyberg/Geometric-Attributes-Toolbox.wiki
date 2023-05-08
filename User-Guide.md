@@ -220,7 +220,6 @@ Here we will first create a binary raster image that is suitable for creating ce
 https://user-images.githubusercontent.com/37108459/233966858-6daf59cf-6396-4abc-bf4b-5ee5042f9266.mp4
 
 
-
 ### 2. Centerlines
 Create a centerline based on the binary raster image. Different centerline tools and parameters are available, please check the scikit-image [manual](https://scikit-image.org/docs/dev/auto_examples/edges/plot_skeleton.html) for more detail. For the purpose of this example, simply use the default values for the Centerlines (skeletonize) tool available in the Raster toolbox.
 
@@ -266,7 +265,9 @@ If manually installing, the checkpoints need to be downloaded and saved within t
 
 ***_Note - The checkpoint files are large (~4gb) and may take several minutes (10+) to download! The configure tool will cause the QGIS interface to become unresponsive during that time._***
 
-Uploading Media2.mp4…
+https://user-images.githubusercontent.com/37108459/236919260-c4aee8b6-eebb-44e0-8edc-7e2ccc8d4ca9.mp4
+
+
 
 ### 2. Segment Anything Model
 
