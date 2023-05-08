@@ -254,7 +254,8 @@ This plot shows where we identify a river verus a mid-channel bar for the select
 https://user-images.githubusercontent.com/37108459/233956750-5b7e180a-4c7a-4853-91cf-8bc8aa02c13f.mp4
 
 
-### 5. Segment Anything Model (SAM) 
+## Segment Anything Model (SAM) 
+### 1. Installation
 To use the SAM model requires first an installation of the [segment-geospatial](https://pypi.org/project/segment-geospatial/) python module and the checkpoints that represent Meta's trained model. Given the numerous dependencies of the segment-geospatial package (GDAL, rasterio, pytorch to name a few), this may be difficult and may require manual installation. However, the configure tool available in the Geometric Attributes toolbox has been designed to aid this process. The Landsat 9 example below is courtesy of the USGS and can be downloaded from the [Earth Explorer](https://earthexplorer.usgs.gov/).
 
 If manually installing, the checkpoints need to be downloaded and saved within the Geometric Attributes plugin found at ~QGIS3\profiles\default\python\plugins\geometric_attributes. The files can be downloaded from:
@@ -265,16 +266,28 @@ If manually installing, the checkpoints need to be downloaded and saved within t
 
 ***_Note - The checkpoint files are large (~4gb) and may take several minutes (10+) to download! The configure tool will cause the QGIS interface to become unresponsive during that time._***
 
-https://user-images.githubusercontent.com/37108459/235864757-e3e7bb1c-0f32-4311-9260-915999dfd61f.mp4
+Uploading Media2.mp4…
+
+### 2. Segment Anything Model
 
 Once the tool is configured, the SAM tool can be used on geospatial images within QGIS! A few caveats of the tools that are important to note. 
 
 1 ) First the input image needs to be a 3 Band RGB image and 8bit. One method to convert an image to the required input is to utilize the gdal_translate tool available in the processing toolbox in QGIS. The ‘-scale min max’ option under ‘Additional command-line parameters’ is useful to scale the input to the require 8 bit range. Remember to select ‘Byte’ as the ‘Output data type’. 
 
-2) The advanced parameters dropdown menu provides additional parameters to fine tune the model. The impact of each parameter on the resulting classification are not quite clear yet but these [notebooks](https://github.com/facebookresearch/segment-anything/tree/main/notebooks) may provide a few hints. I hope that the tool may be of some help! 
+2) The advanced parameters dropdown menu provides additional parameters to fine tune the model. The impact of each parameter on the resulting classification are not quite clear yet but these [notebooks](https://github.com/facebookresearch/segment-anything/tree/main/notebooks) may provide a few hints. 
 
 _TIP – If you open the python console in QGIS before running the SAM script, you will see a progress bar reported in the python console._
 
 https://user-images.githubusercontent.com/37108459/235865028-8546f67a-8c71-4122-b22a-dac098d267af.mp4
+
+### 3. Segment Anything Model with Training Points
+
+The Segment Anything Model with training points will try to identify the objects defined by the training point dataset. Please note that at the moment only EPSG4326 projections are allowed with this tool. 
+
+Using the mutliple masks output will create a three-band raster that defines different levels of confidence (scores). 
+
+https://user-images.githubusercontent.com/37108459/236914891-2f7da4a8-2374-412b-b652-df2ae3dbf600.mp4
+
+
 
 
