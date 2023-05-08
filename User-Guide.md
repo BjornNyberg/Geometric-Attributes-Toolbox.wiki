@@ -253,7 +253,7 @@ This plot shows where we identify a river verus a mid-channel bar for the select
 https://user-images.githubusercontent.com/37108459/233956750-5b7e180a-4c7a-4853-91cf-8bc8aa02c13f.mp4
 
 
-## Segment Anything Model (SAM) 
+## Segment Anything Model
 ### 1. Installation
 To use the SAM model requires first an installation of the [segment-geospatial](https://pypi.org/project/segment-geospatial/) python module and the checkpoints that represent Meta's trained model. Given the numerous dependencies of the segment-geospatial package (GDAL, rasterio, pytorch to name a few), this may be difficult and may require manual installation. However, the configure tool available in the Geometric Attributes toolbox has been designed to aid this process. The Landsat 9 example below is courtesy of the USGS and can be downloaded from the [Earth Explorer](https://earthexplorer.usgs.gov/).
 
@@ -266,8 +266,6 @@ If manually installing, the checkpoints need to be downloaded and saved within t
 ***_Note - The checkpoint files are large (~4gb) and may take several minutes (10+) to download! The configure tool will cause the QGIS interface to become unresponsive during that time._***
 
 https://user-images.githubusercontent.com/37108459/236919260-c4aee8b6-eebb-44e0-8edc-7e2ccc8d4ca9.mp4
-
-
 
 ### 2. Segment Anything Model
 
