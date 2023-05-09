@@ -38,7 +38,9 @@ If the configure tool failed to install and you are on a windows machine with th
     ERROR: Failed building wheel for pycocotools...
     ERROR: Could not build wheels for pycocotools...
 
-Then try to install install Microsoft Visual C++ is 14.0 or greater using the Microsoft C++ Build tools available [here](https://visualstudio.microsoft.com/visual-cpp-build-tools/). Select the 'Desktop Development with C++' option and rerun the configure tool in QGIS. You may have to restart your computer/QGIS prior to using the configure tool. 
+To fix the problem attempt to install Microsoft Visual C++ 14.0 or greater using the Microsoft C++ Build tools available [here](https://visualstudio.microsoft.com/visual-cpp-build-tools/). Select the 'Desktop Development with C++' option and press install. Once installed rerun the configure tool in QGIS and segment-geospatial should be installed without any error. 
+
+_Note - You may have to restart your computer/QGIS prior to using the configure tool after Microsoft Visual C++ installation._ 
 
 ![image](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/assets/37108459/565bde2c-16ae-4105-9e0e-3ca359bc5768)
 
