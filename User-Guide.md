@@ -255,7 +255,7 @@ https://user-images.githubusercontent.com/37108459/233956750-5b7e180a-4c7a-4853-
 
 ## Segment Anything Model
 ### 1. Installation
-To use the SAM model requires first an installation of the [segment-geospatial](https://pypi.org/project/segment-geospatial/) python module and the checkpoints that represent Meta's trained model. Given the numerous dependencies of the segment-geospatial package (GDAL, rasterio, pytorch to name a few), this may be difficult and may require manual installation. However, the configure tool available in the Geometric Attributes toolbox has been designed to aid this process. 
+To use the SAM model requires first an installation of the [segment-geospatial](https://pypi.org/project/segment-geospatial/) python module and the checkpoints that represent Meta's trained model. Given the numerous dependencies of the segment-geospatial package (GDAL, rasterio, pytorch to name a few), this may be difficult and may require manual installation. However, the configure tool available in the Geometric Attributes toolbox has been designed to aid this process. **If the configure tool fails for windows users then check that Microsoft visual studio C++ is greater than 14.0 -> see [here](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/wiki/FAQ#failed-to-install-segment-geospatial) for more information.**
 
 If manually installing, the checkpoints need to be downloaded and saved within the Geometric Attributes plugin found at ~QGIS3\profiles\default\python\plugins\geometric_attributes. The files can be downloaded from:
 
