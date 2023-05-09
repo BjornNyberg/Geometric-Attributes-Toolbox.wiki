@@ -30,7 +30,15 @@ Trim iterations will be able to find multiple endpoints. In this example trim it
 
 ## Failed to install segment-geospatial?
 
-If the configure tool failed to install and you are on a windows machine, then make sure that your Microsoft Visual C++ is 14.0 or greater. Make sure to install the Microsoft C++ Build tools available [here](https://visualstudio.microsoft.com/visual-cpp-build-tools/) and select the Desktop Development with C++ option. Rerun the configure tool in QGIS and restart your computer.  
+If the configure tool failed to install and you are on a windows machine with the error 
+
+    Error: Microsoft Visual C++ 14.0 or greater is required...
+    [end of output]
+    note: This error originates from a subprocess... 
+    ERROR: Failed building wheel for pycocotools...
+    ERROR: Could not build wheels for pycocotools...
+
+then make sure that your Microsoft Visual C++ is 14.0 or greater. Make sure to install the Microsoft C++ Build tools available [here](https://visualstudio.microsoft.com/visual-cpp-build-tools/) and select the Desktop Development with C++ option. Rerun the configure tool in QGIS and restart your computer.  
 
 ![image](https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/assets/37108459/565bde2c-16ae-4105-9e0e-3ca359bc5768)
 
