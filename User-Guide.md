@@ -283,7 +283,10 @@ https://user-images.githubusercontent.com/37108459/235865028-8546f67a-8c71-4122-
 
 The Segment Anything Model with training points will try to identify the objects defined by the training point dataset. 
 
-https://user-images.githubusercontent.com/37108459/236914891-2f7da4a8-2374-412b-b652-df2ae3dbf600.mp4
+
+https://github.com/BjornNyberg/Geometric-Attributes-Toolbox/assets/37108459/779d9579-9f48-43c7-a8e9-5367b0eef529
+
+
 
 
 
