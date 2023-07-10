@@ -12,6 +12,6 @@
 5. **Install the necessary python modules manually.** See the official Python instructions [here](https://packaging.python.org/tutorials/installing-packages/)
 
 Please install the following dependencies: 
-* 'networkx'
+* 'networkx' and 'segment-geospatial=0.5.0'
 
 6. Geometric Attributes is installed and ready!
