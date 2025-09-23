@@ -4,12 +4,13 @@
 2. **Open the QGIS application.**
 3. **Install Geometric Attributes via the Plugin Manager.** Plugins -> Manage and Install Plugins... -> search "Geometric Attributes" -> Install Plugin. 
 4. **Activate the Processing Toolbox.** View -> Panels -> Processing Toolbox Panel. 
+5. **Install SAGA processing via Plugin Manager** Plugins -> Manage and Install Plugins... -> search "SAGA" -> Install Plugin.
 
 ## Windows
-5. Geometric Attributes is installed and ready!
+6. Geometric Attributes is installed and ready!
 
 ## Mac OS or Manual
-5. **Install the necessary python modules manually.** See the official Python instructions [here](https://packaging.python.org/tutorials/installing-packages/)
+7. **Install the necessary python modules manually.** See the official Python instructions [here](https://packaging.python.org/tutorials/installing-packages/)
 
 Please install the following dependencies: 
 * 'networkx' and 'segment-geospatial=0.5.0'
